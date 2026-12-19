@@ -34,6 +34,7 @@ description: 添加或更新论文条目与缩略图。当用户要求添加论�
 - **abbr**：会议用 `NeurIPS 2025` 格式；预印本用 `arXiv`（注意大小写，不是 `Arxiv`）。
 - **author**：`*`/`†` 标记直接贴在姓氏后（`Zhang*†, Kaiyan`），主题会渲染成上标并在 annotation 里解释。本人名字会自动加下划线高亮。
 - **bibtex_show={true}**：所有条目必加（BIB 按钮）。
+- **会议版本单独链接**：会议论文标题与技术报告不同时，用 `openreview={...}` / `aclanthology={...}` 在按钮行生成 OpenReview / ACL Anthology 按钮；会议论文短名写在 `annotation` 里（如 `ICLR 2027 paper: OpenMLE`）。这两个字段已在 `_config.yml` 的 `filtered_bibtex_keywords` 中过滤，不进入导出的 BibTeX。
 - **selected / thread / preview**：三者绑定出现。`thread` 取值 `machinery`（学习机制线）或 `application`（落地应用线），决定首页分组；新增第三条主线需同步改 `_includes/selected_papers.liquid` 的小节标题。
 - 新精选挤掉旧精选时，把旧条目的 `selected`/`thread`/`preview` 三行删掉即可，缩略图文件可留存备用。
 

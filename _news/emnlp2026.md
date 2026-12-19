@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers are accepted to EMNLP 2026: **EEMA** (Main Conference) and [EnterpriseClawBench](https://arxiv.org/abs/2606.23654) (Industry Track). Congrats to the collaborators!
+Two papers are accepted to EMNLP 2026: [EEMA](https://aclanthology.org/2026.emnlp-main.873/) (Main Conference) and [EnterpriseClawBench](https://arxiv.org/abs/2606.23654) (Industry Track). Congrats to the collaborators!
