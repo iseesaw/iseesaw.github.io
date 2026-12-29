@@ -35,7 +35,7 @@ Tokens in `_sass/_variables.scss` (`$frontis-*`), applied in `_sass/_themes.scss
 
 - Links: 信息蓝 `#1A6FD4` (WCAG AA on white); hover: 流通青 `#0097B2`.
 - 跃迁青 `#00C1D4` (`--global-edge-color`) is **structural only** — navbar 3px bottom line, thread-heading left borders. Never body/heading text (fails contrast; VI forbids it).
-- 能量橙 `#FA5F26`: at most ONE occurrence per page (currently the "We are hiring interns!" line in about.md).
+- 能量橙 `#FA5F26`: at most ONE occurrence per page.
 - Geometry: zero border-radius, zero box-shadow on profile photo, thumbnails, buttons, search input. Layers come from color and spacing, not shadows.
 - Font: Inter (loaded in `_config.yml` google_fonts; body override in `_base.scss`). Footer background: pure black `#000000`.
 
